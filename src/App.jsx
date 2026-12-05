@@ -5,6 +5,7 @@ import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
 import { HomeView } from './views/HomeView';
 import { NextAdvanceView } from './views/NextAdvanceView';
 import { ProjectsPreviewView } from './views/ProjectsPreviewView';
+import { StackView } from './views/StackView';
 
 function PortfolioContent() {
   const { activeView } = usePortfolio();
@@ -32,6 +33,7 @@ function PortfolioContent() {
       case 'proyectos':
         return <ProjectsPreviewView />;
       case 'stack':
+        return <StackView />;
       case 'contacto':
       case 'propuesta':
         return <NextAdvanceView viewKey={activeView} />;

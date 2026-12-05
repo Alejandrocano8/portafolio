@@ -6,7 +6,7 @@ const PortfolioContext = createContext(null);
 export const NAV_VIEWS = [
   { id: 'inicio', numeral: 'I', label: 'Presentación y Biografía', ready: true },
   { id: 'proyectos', numeral: 'II', label: 'Proyectos', ready: 'partial' },
-  { id: 'stack', numeral: 'III', label: 'Stack y Estudios', ready: false },
+  { id: 'stack', numeral: 'III', label: 'Stack y Estudios', ready: true },
   { id: 'contacto', numeral: 'IV', label: 'Contacto', ready: false },
   { id: 'propuesta', numeral: 'V', label: 'Propuesta de Valor', ready: false },
 ];
@@ -16,6 +16,9 @@ export function PortfolioProvider({ children }) {
   const [theme, setTheme] = useState('dark');
   const [profile, setProfile] = useState(profileData);
   const [projects, setProjects] = useState([]);
+  const [stack, setStack] = useState([]);
+  const [aiTools, setAiTools] = useState([]);
+  const [timeline, setTimeline] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
@@ -31,6 +34,9 @@ export function PortfolioProvider({ children }) {
         if (!isMounted) return;
         setProfile(data.profile);
         setProjects(data.projects);
+        setStack(data.stack || []);
+        setAiTools(data.aiTools || []);
+        setTimeline(data.timeline || []);
         setLoading(false);
       })
       .catch((err) => {
@@ -62,6 +68,9 @@ export function PortfolioProvider({ children }) {
         toggleTheme,
         profile,
         projects,
+        stack,
+        aiTools,
+        timeline,
         loading,
         error,
       }}

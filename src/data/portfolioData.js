@@ -14,7 +14,7 @@ export const profileData = {
       title: 'Formación Académica',
       subtitle: 'Institución Universitaria Antonio José Camacho',
       description:
-        'Estudiante de tecnología e ingeniería en desarrollo de software, fortaleciendo bases sólidas en lógica de programación, estructuras de datos y diseño de interfaces web con React.',
+        'Mi formación en desarrollo de software me permite fortalecer progresivamente las bases de programación, lógica, estructuras de datos y diseño de soluciones. Complemento estos conocimientos con práctica en desarrollo web, bases de datos y construcción de interfaces con React, aplicándolos en ejercicios y proyectos académicos.',
       tag: 'Educación',
     },
     {
@@ -351,6 +351,114 @@ export const projectsData = [
   },
 ];
 
+export const stackData = [
+  {
+    id: 'stack-frontend',
+    name: 'JavaScript & React',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
+    description:
+      'Desarrollo interfaces web con JavaScript moderno y React, organizando la aplicación en componentes reutilizables y gestionando datos mediante props y Hooks como useState, useEffect y useContext. También considero el diseño adaptable, la accesibilidad y la claridad de la interacción para ofrecer una experiencia consistente en distintos dispositivos.',
+    level: 'Frontend',
+  },
+  {
+    id: 'stack-java',
+    name: 'Java',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg',
+    description:
+      'Aplico Java y los principios de programación orientada a objetos para estructurar la lógica de una aplicación de forma clara. En proyectos y ejercicios prácticos trabajo con validación de datos, operaciones CRUD y servicios backend que pueden conectarse con bases de datos relacionales.',
+    level: 'Backend',
+  },
+  {
+    id: 'stack-php',
+    name: 'PHP',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg',
+    description:
+      'Utilizo PHP para desarrollar funcionalidades del lado del servidor, procesar formularios y organizar operaciones de creación, consulta, actualización y eliminación de datos. En prácticas y proyectos académicos también exploro validaciones, sesiones e integración con bases de datos.',
+    level: 'Backend Web',
+  },
+  {
+    id: 'stack-db',
+    name: 'SQL & PostgreSQL',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg',
+    description:
+      'Trabajo con el modelo relacional usando SQL y PostgreSQL: definición de tablas y relaciones, consultas para recuperar y filtrar información, y operaciones CRUD para respaldar las funciones de una aplicación. También considero la organización e integridad de los datos al diseñar una solución.',
+    level: 'Base de datos',
+  },
+  {
+    id: 'stack-docker',
+    name: 'Docker & Docker Compose',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
+    description:
+      'Uso Docker para empaquetar aplicaciones y sus dependencias en contenedores, y Docker Compose para describir y ejecutar varios servicios desde una configuración común. Esto ayuda a preparar entornos locales reproducibles para aplicaciones, APIs y bases de datos, y simplifica su puesta en marcha durante el desarrollo.',
+    level: 'DevOps',
+  },
+  {
+    id: 'stack-git',
+    name: 'Git & GitHub',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg',
+    description:
+      'Utilizo Git para registrar cambios de forma ordenada, comparar versiones y trabajar con ramas; con GitHub organizo repositorios y comparto proyectos. Este flujo me permite mantener un historial claro, revisar avances y colaborar en trabajos académicos y personales.',
+    level: 'Herramientas',
+  },
+];
+
+export const aiToolsData = [
+  {
+    id: 'ai-copilot',
+    name: 'GitHub Copilot',
+    role: 'Asistente de programación con IA',
+    description:
+      'Lo integro como apoyo durante la escritura de código para explorar sugerencias, completar tareas repetitivas y entender alternativas de implementación. Reviso y pruebo sus propuestas, manteniendo el criterio propio y la responsabilidad sobre el resultado.',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg',
+  },
+  {
+    id: 'ai-opencode',
+    name: 'OpenCode',
+    role: 'Asistente de desarrollo con IA',
+    description:
+      'Lo uso para explorar soluciones, comprender código y recibir apoyo al implementar o revisar funcionalidades. Contrasto las sugerencias con los requisitos del proyecto y las valido mediante pruebas y revisión manual.',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg',
+  },
+  {
+    id: 'ai-antigravity',
+    name: 'Antigravity',
+    role: 'Asistente de IA para productividad',
+    description:
+      'Lo utilizo como apoyo para organizar tareas de desarrollo, explorar enfoques técnicos y preparar borradores de documentación o soluciones. Verifico y adapto las propuestas antes de incorporarlas al proyecto.',
+    image: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg',
+  },
+];
+
+export const timelineData = [
+  {
+    id: 'exp-1',
+    period: '2024',
+    title: 'Prácticas de Mantenimiento de Equipos',
+    company: 'Soporte técnico y mantenimiento',
+    description:
+      'Durante estas prácticas formativas participé en tareas de mantenimiento preventivo y correctivo de equipos, instalación de software y diagnóstico inicial de fallas. El apoyo a usuarios me permitió desarrollar una atención paciente y metódica, identificar problemas antes de proponer soluciones y comunicar indicaciones técnicas con claridad.',
+    type: 'Prácticas',
+  },
+  {
+    id: 'exp-2',
+    period: '2025',
+    title: 'Auxiliar de Soporte Cloud',
+    company: 'Proyecto académico / laboratorio',
+    description:
+      'En el contexto de un proyecto académico y de laboratorio trabajé con conceptos de configuración de entornos cloud, máquinas virtuales, copias de seguridad y despliegue de aplicaciones de prueba. Esta experiencia amplió mi comprensión de redes, disponibilidad y organización de servicios, además de la importancia de documentar y verificar cada configuración.',
+    type: 'Cloud',
+  },
+  {
+    id: 'exp-3',
+    period: '2026',
+    title: 'Practicante DevOps Jr.',
+    company: 'Proyecto personal de infraestructura',
+    description:
+      'En este proyecto personal he explorado la preparación de entornos de desarrollo con Docker y Docker Compose, reuniendo servicios relacionados y documentando los pasos para ponerlos en marcha. El trabajo me permite practicar automatización, control de versiones y mejora continua, además de comprender cómo la configuración del entorno facilita el desarrollo y las pruebas.',
+    type: 'DevOps',
+  },
+];
+
 /**
  * Simula la carga asíncrona de datos del portafolio mediante Promesas.
  */
@@ -360,6 +468,9 @@ export function fetchPortfolioOverview() {
       resolve({
         profile: profileData,
         projects: projectsData,
+        stack: stackData,
+        aiTools: aiToolsData,
+        timeline: timelineData,
       });
     }, 350);
   });
