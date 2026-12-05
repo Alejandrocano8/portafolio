@@ -1,8 +1,8 @@
-import { Code2 } from 'lucide-react';
+import { Code2, Eye } from 'lucide-react';
 
-export function ProjectCard({ project }) {
+export function ProjectCard({ project, onSelect, isSelected }) {
   return (
-    <article className="project-card">
+    <article className={`project-card ${isSelected ? 'selected' : ''}`}>
       <div>
         <div className="project-card-meta">
           <span className="project-category">{project.category}</span>
@@ -25,9 +25,17 @@ export function ProjectCard({ project }) {
         <div className="project-card-footer">
           <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
             <Code2 size={15} />
-            {project.role}
+            <span className="status-badge">{project.status}</span>
           </span>
-          <span className="status-badge">{project.status}</span>
+
+          <button
+            type="button"
+            className="btn-detail"
+            onClick={() => onSelect?.(project)}
+          >
+            <Eye size={14} />
+            Ver Detalle
+          </button>
         </div>
       </div>
     </article>

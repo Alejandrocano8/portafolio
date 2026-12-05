@@ -52,8 +52,8 @@ export function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} {profile.name} · Edición Carmesí v. I</span>
-        <span>Institución Universitaria Antonio José Camacho · Avance 1</span>
+        <span>© {new Date().getFullYear()} {profile.fullName || profile.name} · Edición Carmesí</span>
+        <span>Institución Universitaria Antonio José Camacho · Interfaces en React</span>
       </div>
     </footer>
   );

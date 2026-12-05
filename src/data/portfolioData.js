@@ -505,6 +505,77 @@ export const testimonialsData = [
   },
 ];
 
+export const valuePropositionData = {
+  lead: 'Uno la precisión técnica en mantenimiento y reparación de equipos de cómputo con el desarrollo de software moderno. Mi objetivo es que cada computador recupere su máximo rendimiento físico y que cada solución digital funcione de forma estable, clara y confiable.',
+  repairs: [
+    {
+      id: 'rep-1',
+      code: '01',
+      category: 'Preventivo',
+      title: 'Limpieza Interna y Control Térmico',
+      description:
+        'Desarme cuidadoso, limpieza profunda de polvo en chasis, disipadores y ventiladores, además de cambio de pasta térmica para reducir temperaturas y evitar apagados por calor.',
+      includes: ['Limpieza de ventiladores', 'Cambio de pasta térmica', 'Test de temperatura'],
+    },
+    {
+      id: 'rep-2',
+      code: '02',
+      category: 'Correctivo',
+      title: 'Diagnóstico y Reparación de Hardware',
+      description:
+        'Detección de fallas físicas en laptops y PCs de escritorio: problemas de encendido, fuente de poder, puertos, teclados, pantallas, baterías y reemplazo de piezas dañadas.',
+      includes: ['Pruebas de componentes', 'Cambio de periféricos', 'Revisión eléctrica'],
+    },
+    {
+      id: 'rep-3',
+      code: '03',
+      category: 'Potenciación',
+      title: 'Actualización de SSD y Memoria RAM',
+      description:
+        'Evaluación de compatibilidad e instalación de discos sólidos SSD/NVMe y módulos de memoria RAM, con clonación o migración segura para acelerar equipos lentos.',
+      includes: ['Instalación SSD / NVMe', 'Ampliación de RAM', 'Migración de datos'],
+    },
+    {
+      id: 'rep-4',
+      code: '04',
+      category: 'Software & SO',
+      title: 'Formateo, Respaldo y Optimización',
+      description:
+        'Respaldo previo de archivos importantes, instalación limpia de sistema operativo y drivers oficiales, eliminación de virus/malware y ajuste de arranque para un uso fluido.',
+      includes: ['Copia de seguridad', 'Drivers oficiales', 'Limpieza de malware'],
+    },
+    {
+      id: 'rep-5',
+      code: '05',
+      category: 'Entornos',
+      title: 'Puesta a Punto para Estudio y Desarrollo',
+      description:
+        'Configuración de equipos listos para oficina, universidad o programación: suites ofimáticas, conectividad, herramientas de desarrollo, contenedores Docker y bases de datos.',
+      includes: ['Configuración de red', 'Entornos dev', 'Asesoría de uso'],
+    },
+  ],
+  pillars: [
+    {
+      id: 'pil-1',
+      title: 'Diagnóstico Honesto y Claro',
+      detail:
+        'Explico con lenguaje sencillo qué falla tiene el equipo, qué opciones de reparación existen y qué repuesto conviene realmente antes de intervenirlo.',
+    },
+    {
+      id: 'pil-2',
+      title: 'Visión Integral: Hardware + Software',
+      detail:
+        'Al combinar soporte técnico de equipos con desarrollo en React, Java, PHP, PostgreSQL y Docker, identifico rápido si un problema es físico, de sistema o de aplicación.',
+    },
+    {
+      id: 'pil-3',
+      title: 'Cuidado de Datos y Pruebas Finales',
+      detail:
+        'Priorizo la integridad de tu información y verifico estabilidad, temperatura, puertos y rendimiento antes de entregar cada equipo o proyecto.',
+    },
+  ],
+};
+
 /**
  * Simula la carga asíncrona de datos del portafolio mediante Promesas.
  */
@@ -518,6 +589,7 @@ export function fetchPortfolioOverview() {
         aiTools: aiToolsData,
         timeline: timelineData,
         testimonials: testimonialsData,
+        valueProposition: valuePropositionData,
       });
     }, 350);
   });

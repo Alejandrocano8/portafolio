@@ -5,10 +5,10 @@ const PortfolioContext = createContext(null);
 
 export const NAV_VIEWS = [
   { id: 'inicio', numeral: 'I', label: 'Presentación y Biografía', ready: true },
-  { id: 'proyectos', numeral: 'II', label: 'Proyectos', ready: 'partial' },
+  { id: 'proyectos', numeral: 'II', label: 'Proyectos', ready: true },
   { id: 'stack', numeral: 'III', label: 'Stack y Estudios', ready: true },
   { id: 'contacto', numeral: 'IV', label: 'Contacto', ready: true },
-  { id: 'propuesta', numeral: 'V', label: 'Propuesta de Valor', ready: false },
+  { id: 'propuesta', numeral: 'V', label: 'Propuesta de Valor', ready: true },
 ];
 
 export function PortfolioProvider({ children }) {
@@ -20,6 +20,11 @@ export function PortfolioProvider({ children }) {
   const [aiTools, setAiTools] = useState([]);
   const [timeline, setTimeline] = useState([]);
   const [testimonials, setTestimonials] = useState([]);
+  const [valueProposition, setValueProposition] = useState({
+    lead: '',
+    repairs: [],
+    pillars: [],
+  });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
@@ -39,6 +44,7 @@ export function PortfolioProvider({ children }) {
         setAiTools(data.aiTools || []);
         setTimeline(data.timeline || []);
         setTestimonials(data.testimonials || []);
+        setValueProposition(data.valueProposition || { lead: '', repairs: [], pillars: [] });
         setLoading(false);
       })
       .catch((err) => {
@@ -74,6 +80,7 @@ export function PortfolioProvider({ children }) {
         aiTools,
         timeline,
         testimonials,
+        valueProposition,
         loading,
         error,
       }}

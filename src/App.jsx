@@ -4,9 +4,9 @@ import { Navbar } from './components/Navbar';
 import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
 import { ContactView } from './views/ContactView';
 import { HomeView } from './views/HomeView';
-import { NextAdvanceView } from './views/NextAdvanceView';
 import { ProjectsPreviewView } from './views/ProjectsPreviewView';
 import { StackView } from './views/StackView';
+import { ValueView } from './views/ValueView';
 
 function PortfolioContent() {
   const { activeView } = usePortfolio();
@@ -38,7 +38,7 @@ function PortfolioContent() {
       case 'contacto':
         return <ContactView />;
       case 'propuesta':
-        return <NextAdvanceView viewKey={activeView} />;
+        return <ValueView />;
       default:
         return <HomeView />;
     }
