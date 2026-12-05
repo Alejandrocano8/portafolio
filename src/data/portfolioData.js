@@ -1,8 +1,11 @@
 export const profileData = {
   name: 'Alejandro Cano',
+  fullName: 'Diego Alejandro Cano Muñoz',
   brand: 'AC',
   role: 'Desarrollador de Software & Interfaces en React',
   badge: 'Portafolio Profesional',
+  email: 'canomunozdiegoalejandro@gmail.com',
+  phone: '3226746765',
   headline: 'Construyo interfaces web modernas, rápidas y centradas en el usuario.',
   description:
     'Estudiante de Ingeniería / Desarrollo de Software con conocimientos en Java, JavaScript y PHP, además de Docker, Docker Compose, SQL y PostgreSQL. Me enfoco también en React y en la creación de interfaces web modernas y componentes reutilizables. Este portafolio reúne mis proyectos y soluciones de software.',
@@ -459,6 +462,49 @@ export const timelineData = [
   },
 ];
 
+export const testimonialsData = [
+  {
+    id: 'test-1',
+    author: 'Laura Sofía Mendoza',
+    role: 'Docente de Ingeniería de Software',
+    context: 'Proyecto académico en React',
+    quote:
+      'Diego Alejandro demostró gran compromiso en la estructuración de componentes reutilizables y en el manejo limpio del estado con Hooks. Su capacidad para transformar requerimientos en interfaces claras destaca en clase.',
+  },
+  {
+    id: 'test-2',
+    author: 'Camilo Andrés Rivera',
+    role: 'Compañero de equipo · Desarrollo Web',
+    context: 'Sistema con Java y PostgreSQL',
+    quote:
+      'Trabajar con Diego en la integración del backend y la base de datos fue muy fluido. Siempre mantuvo el código ordenado, documentó los cambios en Git y resolvió rápido los problemas de conexión.',
+  },
+  {
+    id: 'test-3',
+    author: 'Valentina Ospina',
+    role: 'Emprendedora local',
+    context: 'Landing Page Responsive',
+    quote:
+      'Captó exactamente la identidad visual que buscaba para mi negocio y entregó un sitio rápido, fácil de navegar desde el celular y con un diseño moderno que superó mis expectativas.',
+  },
+  {
+    id: 'test-4',
+    author: 'Mateo Herrera Gómez',
+    role: 'Desarrollador Backend Jr.',
+    context: 'Entornos con Docker Compose',
+    quote:
+      'Gracias a su iniciativa preparando los contenedores con Docker y Docker Compose, todo el equipo pudo levantar el entorno local sin errores de configuración y enfocarse en programar.',
+  },
+  {
+    id: 'test-5',
+    author: 'Julián David Torres',
+    role: 'Líder técnico de laboratorio',
+    context: 'Soporte Cloud y Automatización',
+    quote:
+      'Es una persona metódica, receptiva al feedback y con mucha iniciativa para aprender nuevas tecnologías. Cumple con los tiempos acordados y cuida tanto la lógica como el detalle visual.',
+  },
+];
+
 /**
  * Simula la carga asíncrona de datos del portafolio mediante Promesas.
  */
@@ -471,6 +517,7 @@ export function fetchPortfolioOverview() {
         stack: stackData,
         aiTools: aiToolsData,
         timeline: timelineData,
+        testimonials: testimonialsData,
       });
     }, 350);
   });

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Footer } from './components/Footer';
 import { Navbar } from './components/Navbar';
 import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
+import { ContactView } from './views/ContactView';
 import { HomeView } from './views/HomeView';
 import { NextAdvanceView } from './views/NextAdvanceView';
 import { ProjectsPreviewView } from './views/ProjectsPreviewView';
@@ -35,6 +36,7 @@ function PortfolioContent() {
       case 'stack':
         return <StackView />;
       case 'contacto':
+        return <ContactView />;
       case 'propuesta':
         return <NextAdvanceView viewKey={activeView} />;
       default:

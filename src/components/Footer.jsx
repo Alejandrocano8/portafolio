@@ -42,6 +42,11 @@ export function Footer() {
                 </a>
               </li>
             ))}
+            {profile.phone && (
+              <li>
+                <a href={`tel:${profile.phone}`}>Teléfono — {profile.phone}</a>
+              </li>
+            )}
           </ul>
         </div>
       </div>

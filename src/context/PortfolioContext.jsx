@@ -7,7 +7,7 @@ export const NAV_VIEWS = [
   { id: 'inicio', numeral: 'I', label: 'Presentación y Biografía', ready: true },
   { id: 'proyectos', numeral: 'II', label: 'Proyectos', ready: 'partial' },
   { id: 'stack', numeral: 'III', label: 'Stack y Estudios', ready: true },
-  { id: 'contacto', numeral: 'IV', label: 'Contacto', ready: false },
+  { id: 'contacto', numeral: 'IV', label: 'Contacto', ready: true },
   { id: 'propuesta', numeral: 'V', label: 'Propuesta de Valor', ready: false },
 ];
 
@@ -19,6 +19,7 @@ export function PortfolioProvider({ children }) {
   const [stack, setStack] = useState([]);
   const [aiTools, setAiTools] = useState([]);
   const [timeline, setTimeline] = useState([]);
+  const [testimonials, setTestimonials] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
@@ -37,6 +38,7 @@ export function PortfolioProvider({ children }) {
         setStack(data.stack || []);
         setAiTools(data.aiTools || []);
         setTimeline(data.timeline || []);
+        setTestimonials(data.testimonials || []);
         setLoading(false);
       })
       .catch((err) => {
@@ -71,6 +73,7 @@ export function PortfolioProvider({ children }) {
         stack,
         aiTools,
         timeline,
+        testimonials,
         loading,
         error,
       }}
