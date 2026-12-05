@@ -1,44 +1,50 @@
 :root,
 [data-theme='dark'] {
-  --bg-page: #110d0e;
-  --bg-surface: #181113;
-  --bg-card: #1d1316;
-  --bg-card-hover: #25171b;
+  --bg-page: #070405;
+  --bg-surface: #0d0608;
+  --bg-card: #12070a;
+  --bg-card-hover: #19090e;
+  --bg-vignette-top: rgba(122, 10, 24, 0.24);
+  --bg-vignette-bottom: rgba(74, 5, 14, 0.22);
 
-  --crimson: #ff3e4d;
-  --crimson-vivid: #ff5260;
-  --crimson-deep: #9f1239;
-  --crimson-soft: rgba(255, 62, 77, 0.3);
-  --crimson-tint: rgba(255, 62, 77, 0.11);
+  --crimson: #c8192e;
+  --crimson-vivid: #e01f37;
+  --crimson-deep: #5c0712;
+  --crimson-soft: rgba(200, 25, 46, 0.34);
+  --crimson-tint: rgba(154, 12, 30, 0.16);
 
-  --ink-primary: #f7ecee;
-  --ink-secondary: #e2c7cc;
-  --ink-muted: #a68289;
-  --border-line: rgba(255, 62, 77, 0.32);
-  --border-strong: #ff3e4d;
-  --shadow-ink: rgba(255, 62, 77, 0.45);
-  --grain-opacity: 0.055;
+  --ink-primary: #ead8da;
+  --ink-secondary: #bfa3a8;
+  --ink-muted: #7f6167;
+  --ink-on-crimson: #f6e7e9;
+  --border-line: rgba(182, 20, 40, 0.32);
+  --border-strong: #a31224;
+  --shadow-ink: rgba(112, 8, 22, 0.72);
+  --grain-opacity: 0.085;
 }
 
 [data-theme='light'] {
-  --bg-page: #ede7db;
-  --bg-surface: #e4ddd0;
-  --bg-card: #f6f1e7;
-  --bg-card-hover: #fbf8f1;
+  --bg-page: #cfc6bc;
+  --bg-surface: #c3b9ae;
+  --bg-card: #d9d0c6;
+  --bg-card-hover: #e2dad1;
+  --bg-vignette-top: rgba(94, 10, 20, 0.12);
+  --bg-vignette-bottom: rgba(58, 6, 12, 0.12);
 
-  --crimson: #b81428;
-  --crimson-vivid: #dc1e35;
-  --crimson-deep: #7f0d1c;
-  --crimson-soft: rgba(184, 20, 40, 0.34);
-  --crimson-tint: rgba(184, 20, 40, 0.09);
+  --crimson: #8a0f1f;
+  --crimson-vivid: #a31224;
+  --crimson-deep: #4d050f;
+  --crimson-soft: rgba(138, 15, 31, 0.38);
+  --crimson-tint: rgba(138, 15, 31, 0.12);
 
-  --ink-primary: #1a1113;
-  --ink-secondary: #3f282d;
-  --ink-muted: #6e4e54;
-  --border-line: rgba(184, 20, 40, 0.3);
-  --border-strong: #b81428;
-  --shadow-ink: rgba(184, 20, 40, 0.28);
-  --grain-opacity: 0.06;
+  --ink-primary: #120b0d;
+  --ink-secondary: #2e1d20;
+  --ink-muted: #5a3f44;
+  --ink-on-crimson: #f2e4e6;
+  --border-line: rgba(138, 15, 31, 0.35);
+  --border-strong: #8a0f1f;
+  --shadow-ink: rgba(77, 5, 15, 0.38);
+  --grain-opacity: 0.085;
 }
 
 *,
@@ -61,6 +67,9 @@ html {
 body {
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 50% 0%, var(--bg-vignette-top), transparent 58%),
+    radial-gradient(circle at 85% 92%, var(--bg-vignette-bottom), transparent 46%);
   color: var(--ink-primary);
   line-height: 1.65;
   min-height: 100vh;
@@ -257,13 +266,13 @@ a:focus-visible {
 
 .nav-link.active {
   background: var(--crimson);
-  color: #fff;
+  color: var(--ink-on-crimson);
   border-color: var(--crimson);
   box-shadow: 3px 3px 0 var(--shadow-ink);
 }
 
 .nav-link.active .nav-numeral {
-  color: #fff;
+  color: var(--ink-on-crimson);
 }
 
 .nav-link.active:hover {
@@ -382,7 +391,7 @@ a:focus-visible {
 
 .btn-primary {
   background: var(--crimson);
-  color: #fff;
+  color: var(--ink-on-crimson);
 }
 
 .btn-secondary {
